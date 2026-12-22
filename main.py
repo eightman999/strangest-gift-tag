@@ -1,6 +1,6 @@
 import os
 
-LINE = "To: Dad. From: Santa. The socks are a decoy - check inside the toolbox you said was 'organised'."
+LINE = "To: Mum, From: the Tooth Fairy - final payment for 1998, plus interest. Open alone. Do not shake."
 
 
 def main():
